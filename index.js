@@ -3,7 +3,13 @@
 //Nome e xp do heroi
 let nomeDoHeroi = "Link"
 let xpAcumulado = 1000
+let inimigosDerrotados = 50
 let classeDoHeroi = ""
+
+//Inimigos derrotados viram xp
+for(let i = 0; i<inimigosDerrotados; i++ ){
+    xpAcumulado += 20
+}
 
 //Classficador do heroi
 switch(true) {
